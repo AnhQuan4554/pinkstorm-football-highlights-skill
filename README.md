@@ -21,12 +21,12 @@ Mở [mẫu lệnh mỗi trận](prompts/FIRST-RUN.md), hoặc gửi thẳng l�
 Dùng $pinkstorm-football-highlights và prompts/FIRST-RUN.md.
 Video trên máy này: [đường dẫn đầy đủ tới .MOV hoặc .MP4].
 Đội trái / phải trên bảng tỷ số: [tên và màu áo].
-Tỷ số cuối theo thứ tự trái–phải: [nếu biết]. Dựng nháp, chưa đăng.
+Tỷ số cuối theo thứ tự trái–phải: [nếu biết]. Dựng timeline nháp để tôi duyệt; không export.
 ```
 
 Chọn GPT-6.1 Sol mức Medium nếu có trong picker. Nếu skill không hiện, kiểm tra đã mở đúng thư mục repo rồi mở chat Codex mới. Nếu Codex không đọc được đường dẫn video nằm ngoài workspace, cấp quyền đọc đúng đường dẫn hoặc đặt bản sao trong `input/`; không commit thư mục này.
 
-Ưu tiên dùng ChatCut nếu tích hợp trên máy dùng được. Nếu không, Codex có thể dựng local với FFmpeg khi xem được video nguồn và xác định được timecode. Bản nháp ngang 16:9, ưu tiên PinkStorm nhưng giữ bàn và cơ hội đáng kể của cả hai đội. Chỉ đổi tỷ số khi đủ bằng chứng. Khi xem nháp, có thể sửa bằng một câu, ví dụ: “12:34 trong video là bàn PinkStorm; 28:10 không vào; đổi đội khách sang bên trái.”
+Ưu tiên timeline ChatCut chỉnh sửa được. Bản nháp ngang 16:9, mở bằng tên hai đội, ưu tiên bàn và pha nguy hiểm, replay chậm bàn đã xác nhận. Tắt tiếng gốc; chỉ dùng audio người dùng cung cấp. Chỉ đổi tỷ số khi đủ bằng chứng. Khi xem nháp, có thể sửa bằng một câu, ví dụ: “12:34 trong video là bàn PinkStorm; 28:10 không vào; thêm pha ban bật ở 31:12.” Người dùng duyệt rồi tự bấm Export.
 
 ## 3. Đồng bộ hai máy
 
