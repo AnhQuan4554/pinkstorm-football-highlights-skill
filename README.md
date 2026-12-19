@@ -28,6 +28,8 @@ Chọn GPT-6.1 Sol mức Medium nếu có trong picker. Nếu skill không hiệ
 
 Ưu tiên timeline ChatCut chỉnh sửa được. Bản nháp ngang 16:9, mở bằng tên hai đội, ưu tiên bàn và pha nguy hiểm, replay chậm bàn đã xác nhận. Tắt tiếng gốc; chỉ dùng audio người dùng cung cấp. Chỉ đổi tỷ số khi đủ bằng chứng. Khi xem nháp, có thể sửa bằng một câu, ví dụ: “12:34 trong video là bàn PinkStorm; 28:10 không vào; thêm pha ban bật ở 31:12.” Người dùng duyệt rồi tự bấm Export.
 
+Mặc định giữ độ phân giải và fps thực của nguồn tốt nhất cho bản YouTube. Nếu có nguồn 1440p hoặc 2160p thì không hạ xuống 1080p; nếu chỉ có 1080p thì không phóng lên 4K. Có thể dựng với proxy nhẹ nhưng bản xuất phải dùng nguồn chất lượng cao nhất.
+
 ## 3. Đồng bộ hai máy
 
 - **Trước khi làm:** vào thư mục repo, chạy `git pull --ff-only`, sau đó mở chat Codex mới để dùng rule mới.
