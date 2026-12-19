@@ -1,6 +1,6 @@
 # PinkStorm Football Highlights
 
-Bộ rule, skill và prompt cho Codex dựng highlight bóng đá sân 7 của FC PinkStorm. Repo không chứa video và không tự động tải hay đăng YouTube.
+Bộ rule, skill và prompt cho Codex dựng highlight bóng đá sân 7 của FC PinkStorm. Repo không chứa video, nhạc hoặc logo và không tự động tải hay đăng YouTube.
 
 ## 1. Cài trên Mac hoặc Windows
 
@@ -30,7 +30,11 @@ Chọn GPT-6.1 Sol mức Medium nếu có trong picker. Nếu skill không hiệ
 
 Mặc định giữ độ phân giải và fps thực của nguồn tốt nhất cho bản YouTube. Nếu có nguồn 1440p hoặc 2160p thì không hạ xuống 1080p; nếu chỉ có 1080p thì không phóng lên 4K. Có thể dựng với proxy nhẹ nhưng bản xuất phải dùng nguồn chất lượng cao nhất.
 
-## 3. Đồng bộ hai máy
+## 3. Preset Bình Minh và asset dùng lại
+
+Xem [mẫu dựng Bình Minh](.agents/skills/pinkstorm-football-highlights/references/binh-minh-workflow.md). Trên **mỗi máy**, đặt bản logo chính thức và nhạc bạn muốn dùng vào `assets-local/` trong thư mục repo, hoặc chỉ đường dẫn riêng trong prompt. Git đồng bộ hướng dẫn và thông số dựng, **không** đồng bộ các file media. Chuyển logo và nhạc được phép dùng giữa hai máy bằng thư mục riêng nếu cần.
+
+## 4. Đồng bộ hai máy
 
 - **Trước khi làm:** vào thư mục repo, chạy `git pull --ff-only`, sau đó mở chat Codex mới để dùng rule mới.
 - **Sau khi sửa:** chỉ stage các file rule, skill hoặc prompt đã sửa, xem lại bằng `git diff --cached`, rồi commit và `git push`. Máy kia chỉ cần pull.

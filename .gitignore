@@ -13,3 +13,12 @@ input/
 output/
 reports/
 .DS_Store
+
+# Match-specific and reusable media stay off this public repo.
+assets-local/
+*.[mM][pP]3
+*.[mM]4[aA]
+*.[wW][aA][vV]
+*.[aA][aA][cC]
+*.[fF][lL][aA][cC]
+*.[oO][gG][gG]

@@ -5,6 +5,8 @@ description: Rà video iPhone sân 7, chọn bàn và cơ hội của hai đội
 
 # Quy trình dựng PinkStorm
 
+Dùng [mẫu Bình Minh](references/binh-minh-workflow.md) cho nhịp dựng, nhạc, chuyển cảnh và kiểm bản duyệt. Các thông số của trận mẫu là điểm xuất phát, không phải chỉ tiêu cố định.
+
 ## 1. Kiểm nguồn
 - Xác nhận đúng một video trận từ file đọc được hoặc media đã import vào đúng project ChatCut; kiểm thời lượng, chiều xoay, khả năng xem khung hình và audio riêng nếu có. Không có video hoặc không xem được hình: báo rõ, không đoán pha.
 - Kiểm thông số thực của file nguồn (độ phân giải và fps), không suy ra từ tên file hoặc menu YouTube. Nếu có nhiều bản của cùng một trận, ưu tiên bản tốt nhất còn có sẵn, ví dụ 1440p hoặc 2160p nếu nguồn có chất lượng đó. Không tự tải nguồn mới nếu chưa được yêu cầu.
@@ -25,7 +27,8 @@ description: Rà video iPhone sân 7, chọn bàn và cơ hội của hai đội
 ## 4. Dựng bản nháp và bàn giao để duyệt
 - Bản ngang 16:9. Mở bằng tiêu đề “PinkStorm FC vs [tên đối thủ]”, có thể đặt trên cảnh sân; thiếu tên thì dùng nhãn tạm, không tự đoán. Sau tiêu đề, dựng theo thứ tự trận. Giữ đường chuyền mở pha, kết quả và phản ứng cần thiết; cắt thời gian chết, không ép thời lượng. Mốc tham khảo: vào trước điểm chính 4–8 giây và ra sau 2–4 giây; nới nếu cần hiểu pha phối hợp.
 - Cho người xem thấy bàn ở tốc độ thật trước. Sau mỗi bàn xác nhận có hình đủ rõ, chèn một replay từ chính nguồn, gắn nhãn “REPLAY” và tua chậm chọn lọc ở cú dứt điểm/khoảnh khắc bóng qua vạch (thường 0,5–0,75×, tùy độ mượt). Zoom nhẹ chỉ khi vẫn thấy bóng và khung thành; ưu tiên giữ góc rộng nếu zoom làm mất ngữ cảnh. Không dựng lại bàn khuất, không replay như bàn với pha còn nghi, không cộng tỷ số lần nữa. Hết replay thì trở lại diễn biến trận.
-- Mặc định tắt toàn bộ audio gốc trên timeline, kể cả đoạn replay. Khi người dùng gửi audio, đặt trên track riêng để dễ chỉnh. Nếu chưa có, để bản nháp im lặng, không tự chọn hoặc lấy nhạc từ video tham chiếu.
+- Tắt toàn bộ tiếng gốc, kể cả replay. Đặt nhạc đã được người dùng chọn trên track riêng; lặp vừa đủ đến hết, nối bằng crossfade ngắn và fade đầu/cuối. Kiểm mức âm, không vỡ tiếng và không bị hụt hoặc gãy ở chỗ lặp. Không tự tái sử dụng `Stay With Me` cho trận khác nếu người dùng chưa chọn. Nếu chưa có nhạc, để bản nháp im lặng.
+- Dùng logo chính thức FC PinkStorm do người dùng cung cấp. Preset chuyển cảnh logo khoảng 1,1 giây, có nhịp giữ ngắn để đọc được logo trên điện thoại; chỉ dùng ở điểm chuyển hợp lý (ví dụ vào replay hoặc sang phần mới), không che bóng/gôn lúc then chốt. Nếu thiếu logo, dùng cắt thẳng và báo thiếu, không lấy logo trên mạng hay tự vẽ thay.
 - Dùng đúng project ChatCut, dựng bằng các clip và track chỉnh sửa được, mở timeline để người dùng theo dõi khi công cụ cho phép. Giữ nguyên file gốc. Nếu không có ChatCut hoặc không xem được footage, bàn giao các mốc đã xác minh và báo rõ phần còn thiếu. Không tự render hoặc export, kể cả bằng FFmpeg; người dùng duyệt rồi tự bấm Export. Không tự upload footage hay đăng video.
 - Chất lượng bàn giao: đặt timeline và gợi ý thiết lập Export theo độ phân giải và fps của nguồn chất lượng cao nhất, phù hợp tỷ lệ đầu ra. Với bản YouTube ngang, giữ 1440p/2160p và fps gốc (ví dụ 2160p60), không mặc định 1080p; không tăng fps hoặc phóng nguồn thấp lên để gắn nhãn chất lượng cao. Có thể dùng proxy để tua mượt, nhưng phải dùng lại nguồn tốt nhất khi xuất. Nếu giới hạn công cụ hoặc nền tảng buộc hạ, báo trước và để người dùng quyết định. Khi có file đã xuất, kiểm thông số thực và đối chiếu với nguồn trước khi bàn giao bản cuối.
-- Kiểm tiêu đề, thứ tự pha, bóng/gôn còn trong khung, replay mượt, tỷ số chỉ nhảy một lần và audio gốc đã tắt. Gửi timeline nháp cùng các pha còn nghi để người dùng chỉ mốc sửa.
+- Kiểm tiêu đề, thứ tự pha, bóng/gôn còn trong khung, replay mượt, tỷ số chỉ nhảy một lần mỗi bàn, logo có nhịp giữ dễ thấy, nhạc chạy đến hết và audio gốc đã tắt. Gửi timeline nháp cùng các pha còn nghi để người dùng chỉ mốc sửa.
